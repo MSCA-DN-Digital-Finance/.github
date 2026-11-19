@@ -1,0 +1,32 @@
+name: Refresh profile publications
+
+on:
+  schedule:
+    - cron: '17 8 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-publications
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.repository == 'MSCA-DN-Digital-Finance/.github' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+      - name: Refresh and commit the publication list
+        run: |
+          python3 scripts/refresh_publications.py
+          git add -- profile/README.md
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh recent publications on the organization profile'
+          git push origin HEAD:main
