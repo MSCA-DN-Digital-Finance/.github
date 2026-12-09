@@ -25,8 +25,8 @@ The other work packages cover [WP6 · Doctoral training](https://github.com/MSCA
 
 <!-- recent-publications:start -->
 
+- [Decarbonizing the S&amp;P 500: sectoral trade-offs under tracking-error constraints](https://msca-dn-digital-finance.github.io/Publications/#paper-zenodo-24470153) · Journal article · 2026-12-08
 - [Applications of interpretable and explainable machine learning in insurance pricing](https://msca-dn-digital-finance.github.io/Publications/#paper-applications-of-interpretable-and-explainable-machine-learning-in-insurance-pricing) · Journal article · 2026-12-07
-- [Decarbonizing the S&amp;P 500: Sectoral Trade-offs Under Tracking-Error Constraints](https://msca-dn-digital-finance.github.io/Publications/#paper-zenodo-24470153) · Preprint · 2026-11-23
 - [A Survey on Current Practices for Time Series Foundation Model Evaluation](https://msca-dn-digital-finance.github.io/Publications/#paper-zenodo-24279624) · Preprint · 2026-11-16
 - [Causal Analysis for Time Series Foundation Models](https://msca-dn-digital-finance.github.io/Publications/#paper-zenodo-24277473) · Preprint · 2026-11-16
 - [Causal Analysis of Financial Time Series Pattern Preservation in Time Series Foundation Models](https://msca-dn-digital-finance.github.io/Publications/#paper-zenodo-24278429) · Conference paper · 2026-11-16
