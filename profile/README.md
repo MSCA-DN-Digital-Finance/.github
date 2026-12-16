@@ -25,11 +25,11 @@ The other work packages cover [WP6 · Doctoral training](https://github.com/MSCA
 
 <!-- recent-publications:start -->
 
+- [ReSHAP: A Redundancy-Weighted Generalization of Shapley Attribution - Extended Version](https://msca-dn-digital-finance.github.io/Publications/#paper-zenodo-25227958) · Research output · 2026-12-15
 - [Decarbonizing the S&amp;P 500: sectoral trade-offs under tracking-error constraints](https://msca-dn-digital-finance.github.io/Publications/#paper-zenodo-24470153) · Journal article · 2026-12-08
 - [Applications of interpretable and explainable machine learning in insurance pricing](https://msca-dn-digital-finance.github.io/Publications/#paper-applications-of-interpretable-and-explainable-machine-learning-in-insurance-pricing) · Journal article · 2026-12-07
 - [A Survey on Current Practices for Time Series Foundation Model Evaluation](https://msca-dn-digital-finance.github.io/Publications/#paper-zenodo-24279624) · Preprint · 2026-11-16
 - [Causal Analysis for Time Series Foundation Models](https://msca-dn-digital-finance.github.io/Publications/#paper-zenodo-24277473) · Preprint · 2026-11-16
-- [Causal Analysis of Financial Time Series Pattern Preservation in Time Series Foundation Models](https://msca-dn-digital-finance.github.io/Publications/#paper-zenodo-24278429) · Conference paper · 2026-11-16
 
 <!-- recent-publications:end -->
 
